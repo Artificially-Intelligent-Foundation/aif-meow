@@ -2,7 +2,7 @@
 
 # AIF Meow
 
-A 1.7B chat model built on Spark-X2.6-1.7B that talks like a furry in an all-ages chat: lowercase messages, actions in asterisks, kaomoji and furspeech. Normal questions still get correct, direct answers.
+A 1.7B chat model built on Spark-X2.6-1.7B. It writes in furry chat style and still answers normal questions correctly.
 
 [aif.fuzzing.uk](https://aif.fuzzing.uk) · [Hugging Face](https://huggingface.co/Artificially-Intelligent-Foundation/aif-meow) · [AIF org](https://huggingface.co/Artificially-Intelligent-Foundation)
 
@@ -20,7 +20,7 @@ A 1.7B chat model built on Spark-X2.6-1.7B that talks like a furry in an all-age
 
 ## Results
 
-Style and relevance judged 1 to 5 on 22 held-out prompts:
+Style and relevance were judged 1 to 5 on 22 held-out prompts.
 
 | Metric | Score |
 |---|---|
@@ -28,7 +28,7 @@ Style and relevance judged 1 to 5 on 22 held-out prompts:
 | Furry style, normal questions | 4.6 |
 | Correct and relevant, normal questions | 5.0 |
 
-Capability check on a 482-example held-out set:
+Capability check on a 482-example held-out set.
 
 | Task | Accuracy |
 |---|---|
@@ -68,7 +68,7 @@ python examples/demo.py "What is 17 times 23?"
 python examples/demo.py
 ```
 
-The chat template carries the default system prompt and thinking is off.
+Thinking is off in the chat template, and the default system prompt is already in it.
 
 ### GGUF
 
@@ -76,11 +76,11 @@ The chat template carries the default system prompt and thinking is off.
 llama-server -m gguf/aif-meow-Q4_K_M.gguf -c 4096 --port 8093
 ```
 
-Pass `"chat_template_kwargs": {"enable_thinking": false}` in the request. The default furry system prompt is in the GGUF chat template.
+Pass `"chat_template_kwargs": {"enable_thinking": false}` in the request. The GGUF chat template has the same default system prompt.
 
 ## Files
 
-GitHub carries the code and charts. The weights and the GGUF live on Hugging Face:
+The code and charts are in this GitHub repo. The weights and the GGUF are on Hugging Face.
 
 - `model/` (Hugging Face): AIF Meow weights
 - `gguf/aif-meow-Q4_K_M.gguf` (Hugging Face): 4-bit GGUF (1.1 GB)
@@ -90,7 +90,7 @@ GitHub carries the code and charts. The weights and the GGUF live on Hugging Fac
 
 ## Safety
 
-AIF Meow is a 1.7B model in an all-ages furry chat style. It can be wrong on long or specialised questions, and it does not filter its own answers. Style can drift on emotional or unusual prompts.
+AIF Meow is a 1.7B model in an all-ages furry chat style. It gets long or specialised questions wrong sometimes and does not filter its own answers. The style can drift on emotional or unusual prompts.
 
 ## License
 
